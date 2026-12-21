@@ -2,6 +2,8 @@
 
 Mindmap study notes for the KSSM Sejarah Tingkatan 4 textbook (Malaysia), covering Bab 1–10.
 
+**Release:** [v1.0](CHANGELOG.md) — initial public release.
+
 Each chapter folder contains:
 
 - **XMind map** (`.xmind`) — full topic tree: content sections plus Inti Pati, Elemen Kewarganegaraan & Nilai Sivik, KPS, Glosari, and Soalan Ulang Kaji
